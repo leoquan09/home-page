@@ -1,0 +1,24 @@
+body {
+    background-color:cadetblue;
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+}
+
+img {
+    max-width: 25%;
+    border-radius: 8px;
+    border: 2px solid #333333;
+}
+
+.top {
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.middle-sub {
+    display: flex;
+    gap: 10px;
+}
