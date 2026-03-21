@@ -5,6 +5,8 @@ body {
 }
 
 img {
+    aspect-ratio: 13/8;
+    object-fit: cover;
     max-width: 25%;
     border-radius: 8px;
     border: 2px solid #333333;
